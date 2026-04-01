@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Pipeline artefacts — never commit extracted content or EPUBs
+artefacts/*
+!artefacts/.gitkeep
+
+# Test PDFs — keep source books out of the repo
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
