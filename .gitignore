@@ -14,3 +14,16 @@ artefacts/*
 # OS
 .DS_Store
 Thumbs.db
+
+# Secrets
+.env
+
+# Instructions
+PROJECT_AIMS.md
+STYLE_GUIDE.md
+
+# Build chat
+.claude
+
+# Experiments
+experiments
